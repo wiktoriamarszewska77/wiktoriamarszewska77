@@ -1,83 +1,128 @@
-<img align="right" alt="Codin-GIF" width="300" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHhmemg5cmYzcm1nYm5zbjZjbDBwamRocHYxZnJnOWY0anFxZ3Y3ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Rpl1sod1vCXK0L2SUN/giphy.gif">
-<h1 align="left">Hi there, I'm Wiktoria👋</h1>
 
-<h4 align="left">
-✅ I am a dedicated and enthusiastic individual with a strong passion for programming and continuous learning.
+<h1 align="center">Hi there, I'm Wiktoria 👋</h1>
 
-✅ I am constantly seeking opportunities to expand my knowledge and skills in the ever-evolving field of software development.
+<h3 align="center">Full-Stack Software Developer</h3>
 
-✅ My goal is to further enhance my expertise in backend but also  frontend technologies, improve my problem-solving abilities, and contribute to impactful projects that push the boundaries of innovation.
-</h4>
+<p align="center">
+    Building reliable applications, solving complex problems and turning ideas into practical software solutions.
+</p>
 
-
-
-<h2 align="left">Connect with me:</h2>
-<p align="left">
-    <a href="mailto:wiktoria.marszewska@wp.pl" target="_blank">
-        <img align="center" src="https://cdn.worldvectorlogo.com/logos/mail-ios.svg" alt="wiktoria.marszewska@wp.pl" height="30" width="40" />
+<p align="center">
+    <a href="mailto:wiktoria.marszewska@wp.pl">
+        <img src="https://img.shields.io/badge/Email-Contact%20me-0078D4?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/>
+    </a>
+    <a href="https://github.com/wiktoriamarszewska77">
+        <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
     </a>
 </p>
 
-<h2>Languages and Tools:</h2>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/python-5.svg" alt="Python" width="40" height="40"/> 
-</a>
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" height="40"/> 
-</a>
-<a href="https://flask.palletsprojects.com/en/3.0.x/" target="_blank" rel="noreferrer"> 
-    <img src="https://nordicapis.com/wp-content/uploads/How-to-Create-an-API-Using-The-Flask-Framework-1024x576.png" alt="Flask" width="40" height="40"/> 
-</a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/bootstrap-5-1.svg" alt="Bootstrap" width="40" height="40"/> 
-</a>
-<a href="https://pl.wikipedia.org/wiki/HTML" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/html-1.svg" alt="HTML" width="40" height="40"/> 
-</a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/css-3.svg" alt="CSS" width="40" height="40"/> 
-</a>
-<a href="https://www.postman.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/postman.svg" alt="Postman" width="40" height="40"/> 
-</a>
-<a href="https://sentry.io/welcome/?utm_source=google&utm_medium=cpc&utm_id=%7B20398270056%7D&utm_campaign=Google_Search_Brand_SentryKW_EMEA_Alpha&utm_content=g&utm_term=sentry&gad_source=1&gclid=CjwKCAjwupGyBhBBEiwA0UcqaIErTDmwHXiYHmzdoOCoWmLmBRflPXVfLZfyw86HOSwoGXVl-q-vbBoCl3sQAvD_BwE" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/sentry-3.svg" alt="Sentry" width="40" height="40"/> 
-</a>
-<a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Sqlite-square-icon.svg/1200px-Sqlite-square-icon.svg.png" alt="SQLite3" width="40" height="40"/> 
-</a>
-<a href="https://www.postgresql.org.pl/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/postgresql.svg" alt="PostgreSQL" width="40" height="40"/> 
-</a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/docker.svg" alt="Docker" width="40" height="40"/> 
-</a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/git-icon.svg" alt="Git" width="40" height="40"/> 
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/javascript-1.svg" alt="JavaScript" width="40" height="40"/> 
-</a>
-<a href="https://www.postman.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/postman.svg" alt="Postman" width="40" height="40"/> 
-</a>
-<a href="https://www.django-rest-framework.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://data.epa.ie/wp-content/uploads/2017/10/rest-api.png" alt="RestAPI" width="40" height="40"/> 
-</a>
-<a href="https://docs.celeryq.dev/en/stable/" target="_blank" rel="noreferrer"> 
-    <img src="https://img.stackshare.io/service/1075/celery.png" alt="Celery" width="40" height="40"/> 
-</a>
-<a href="https://docs.pytest.org/en/8.2.x/" target="_blank" rel="noreferrer"> 
-    <img src="https://docs.pytest.org/en/8.2.x/_static/pytest_logo_curves.svg" alt="Pytest" width="40" height="40"/> 
-</a>
-<a href="https://docs.python.org/3/library/unittest.html" target="_blank" rel="noreferrer"> 
-    <img src="https://browserstack.wpenginepowered.com/wp-content/uploads/2023/08/Unittest-Framework-250x296.png" alt="Unitest" width="40" height="40"/> 
-</a>
+---
 
+## 👩‍💻 About Me
 
+<img align="right" alt="Coding" width="280" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHhmemg5cmYzcm1nYm5zbjZjbDBwamRocHYxZnJnOWY0anFxZ3Y3ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Rpl1sod1vCXK0L2SUN/giphy.gif"/>
 
-<h2 align="left">Github Stats:</h2>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=wiktoriamarszewska77&show_icons=true&locale=en&layout=compact" alt="wiktoriamarszewska77" /></p>
+I'm a Full-Stack Software Developer with a passion for creating reliable, maintainable and user-friendly software.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=wiktoriamarszewska77&show_icons=true&locale=en" alt="wiktoriamarszewska77" /></p>
+- 💻 Developing full-stack web and mobile applications.
+- ⚙️ Building backend services, REST APIs and system integrations.
+- 🏢 Creating business applications and ERP integrations.
+- 🗄️ Working with relational and NoSQL databases.
+- 🚀 Deploying and maintaining production applications.
+- 🔐 Interested in application security, performance and software architecture.
+- 📚 Continuously expanding my technical knowledge and improving my development skills.
 
+<br clear="all"/>
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=ts,js,python" alt="TypeScript, JavaScript, Python"/>
+</p>
+
+### Frontend Development
+
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=angular,html,css,sass,bootstrap" alt="Frontend technologies"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ionic/ionic-original.svg" width="48" height="48" alt="Ionic"/>
+</p>
+
+### Backend Development
+
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask" alt="Backend technologies"/>
+</p>
+
+### Databases
+
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=mongodb,postgres,sqlite" alt="Databases"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="Microsoft SQL Server"/>
+</p>
+
+### Mobile Development
+
+<p align="left">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ionic/ionic-original.svg" width="48" height="48" alt="Ionic"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/capacitor/capacitor-original.svg" width="48" height="48" alt="Capacitor"/>
+    <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio"/>
+</p>
+
+### DevOps & Infrastructure
+
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=docker,nginx,linux,ubuntu,cloudflare,netlify" alt="DevOps and infrastructure"/>
+</p>
+
+### Development Tools
+
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,powershell,sentry" alt="Development tools"/>
+</p>
+
+### Testing & API Development
+
+<p align="left">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="48" height="48" alt="Pytest"/>
+    <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST API"/>
+    <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge" alt="Django REST Framework"/>
+    <img src="https://img.shields.io/badge/Unittest-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Unittest"/>
+    <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery"/>
+</p>
+
+---
+
+## 🎯 Areas of Expertise
+
+| Area | Focus |
+| :--- | :--- |
+| Full-Stack Development | Web applications and end-to-end software solutions |
+| Backend Engineering | REST APIs, business logic and system integrations |
+| Frontend Development | Responsive and user-friendly interfaces |
+| Mobile Development | Cross-platform applications and device integrations |
+| Database Management | SQL, NoSQL and data processing |
+| Enterprise Software | ERP integrations and business process automation |
+| DevOps | Docker, VPS deployment, monitoring and backups |
+| Software Quality | Testing, debugging, performance and security |
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in new challenges, innovative projects and opportunities to grow as a software developer.
+
+<p align="center">
+    <a href="mailto:wiktoria.marszewska@wp.pl">
+        <img src="https://img.shields.io/badge/Get_in_touch-0078D4?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact me"/>
+    </a>
+</p>
+
+---
+
+<p align="center">
+    <i>Turning complex problems into simple, effective software solutions.</i>
+</p>
